@@ -1,3 +1,5 @@
+import "react-native-gesture-handler";
+import "@/utils/reanimated";
 import { registerRootComponent } from 'expo';
 
 import App from './App';
